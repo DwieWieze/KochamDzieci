@@ -123,3 +123,54 @@ main h1{
     font-size: 48px;
     color: #254D40;
 }
+
+#container{
+    display: flex;
+    flex-direction: row;    
+}
+
+aside{
+    border-radius: 24px;
+    display: flex;
+    padding: 20px;
+    flex-direction:column;
+    background-color: white;
+}
+
+.head_of_aside{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap:10rem;
+}
+
+.head_of_aside h2:first-child{
+    font-size:23px;
+    font-family: var(--nunito);
+    font-weight: 700;
+    font-style: bold;
+    color:#254D40;
+}
+
+.head_of_aside h2:last-child{
+    font-size:16px;
+    font-family: var(--nunito);
+    font-weight: 700;
+    font-style: bold;
+    color:#254D40;
+}
+
+.line{
+    background-color: #D7DDCF;
+    height:1px;
+}
+
+aside span{
+    font-family: var(--inter);
+    font-weight: 400;
+    font-size:13px;
+    color:#5C6B61;
+}
+
+
+
