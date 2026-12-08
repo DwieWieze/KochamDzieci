@@ -1,2 +1,2 @@
 # KochamDzieci
-lubie gonic dzieci i patrzec na ich ciala
+Mega important Project for Ms. Klekot lesson about preschool
