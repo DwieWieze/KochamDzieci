@@ -156,6 +156,10 @@ main {
   }
 }
 footer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
     background-color: #254D40;
     color: white;
     padding: 20px;
