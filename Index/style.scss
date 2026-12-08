@@ -7,6 +7,7 @@ $primary-color: #254D40;
 $white: #ffffff;
 $font-main: 'Nunito', sans-serif;
 $font-secondary: 'Inter', sans-serif;
+$Text-color: #5C6B61;
 
 * {
   margin: 0;
@@ -81,14 +82,53 @@ header {
       border-radius: 26px;
       width: 216px;
       height: 52px;
-      cursor: pointer;
     }
 main{
   .connector{
     display: flex;
   }
-
+  p:has(+ h1){
+    color: $primary-color;
+    background-color: $card-bg;
+    border-radius: 26px;
+    width: 237px;
+    padding: 10px 0 10px 15px;
+    margin-left: 20px;
+    font-weight: 900;
+    font-size: 10px;
+    line-height: 12px;
+    margin-left: 40px;
+  }
   
+  h1{
+    color:$primary-color;
+    font-size: 76px;
+    margin-left: 40px;
+  }
+  h1 + p{
+    color: $Text-color;
+    font-size: 18px;
+    line-height: 24px;
+    margin-left: 40px;
+  }
+  .left{
+    width: 50%;
+  }
+  .right{
+    p{
+        background-color: #F4C85A;
+        color: $primary-color;
+        padding: 20px;
+        border-radius: 26px;
+        width: 320px;
+        margin-left: 130px;
+    }
+    .ilustracja {
+    width: 100%;
+    max-width: 614px;
+    height: auto;
+      }
+  }
   .formularzowy {
       background-color: $white;
       color: $primary-color;
@@ -99,6 +139,7 @@ main{
     display: flex;
     gap: 20px;
     margin-top: 40px;
+    padding-left: 40px;
 
     a {
       padding: 15px 28px;
@@ -114,11 +155,73 @@ main{
     }
   }
   #banner{
-    display: flex;
-    flex-direction: row;
+    margin-top: 20px;
+    background-color: $primary-color;
+    padding: 40px 0 40px 0;
+    color:$bg-color;
     ol{
+      
       list-style-type: decimal-leading-zero;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+    li{
+      padding-left: 20px;
+
+    }
+    li:first-child{
+      margin-left: 150px;
+      margin-right: -150px;
+    }
+    li:last-child{
+      margin-right: 150px;
+      margin-left: -150px;
+    }
+    ol li::marker{
+      color: #F4C85A;
     }
     
+
+    
   }
+  .drugi{
+      .right{
+        p{
+          background-color: transparent;
+          color: $primary-color;
+          padding: 20px;
+          width: 320px;
+          margin-left: 130px;
+      }
+      ol{
+        list-style-type: decimal-leading-zero;
+        padding-left: 40px;
+      }
+      li::marker{
+        color: #A44930;
+        font-weight: 700;
+      }
+    }
+
+
+
+
 }
+
+}
+
+
+
+footer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+    background-color: #254D40;
+    color: white;
+    padding: 20px;
+}
+
+
