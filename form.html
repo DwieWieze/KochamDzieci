@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz rekrutacyjny</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h2>Przedszkole 6767</h2>
+            <span>Вінниця · Winnica, Ukraina</span>
+        </div>
+        <nav>
+            <a href="#o-przedszkolu">O przedszkolu</a>
+            <a href="#plan-dnia">Plan dnia</a>
+            <a href="#dla-rodzicow">Dla rodziców</a>
+            <a href="#kontakt">Kontakt</a>
+            <button type="button">Rekrutacja -&gt;</button>
+        </nav>
+    </header>
+
+    <main>
+        <a href=""> <- Wróć na stronę główną</a>
+        <h1>Pierwszy krok do nowej przygody</h1>
+
+        <div id="container">
+            <aside>
+                <div>
+                    <h2>01 Przykładowe zgłoszenie</h2>
+                    <h2>02 Potwierdzenie</h2>
+                </div>
+                <div>
+                    <span>Dane pokazowe · pola w tym prototypie nie są edytowane.</span>
+                    <form>
+                        <div>
+                            <label>
+                                Imię dziecka
+                                <input type="text" placeholder="Sofija" readonly>
+                            </label>
+                            <label>
+                                Wiek dziecka
+                                <input type="number" placeholder="4" min="1" max="7" readonly>
+                            </label>
+                        </div>
+                        <label>
+                            Imię i nazwisko rodzica / opiekuna
+                            <input type="text" placeholder="Ołena Kowalenko" readonly>
+                        </label>
+                        <label>
+                            Adres e-mail
+                            <input type="email" placeholder="rodzic@example.com" readonly>
+                        </label>
+                        <button type="submit">Zobacz potwierdzenie -></button>
+                    </form>
+                </div>
+            </aside>
+
+            <div id="inf">
+                <h2>Miło Was poznać</h2>
+                <p>Dobry początek to spokojna rozmowa. Ten prototyp pokazuje, jak może wyglądać proces zgłoszenia.</p>
+                <ol>
+                    <li>
+                        <p>Zobacz przykład</p>
+                        <span>Zapoznaj się z układem formularza.</span>
+                    </li>
+                    <li>
+                        <p>Przejdź dalej</p>
+                        <span>Sprawdź ekran potwierdzenia.</span>
+                    </li>
+                    <li>
+                        <p>Poznaj kolejne kroki</p>
+                        <span>Wróć do informacji o przedszkolu.</span>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
