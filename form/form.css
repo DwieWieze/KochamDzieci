@@ -1,176 +1,519 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Nunito:wght@200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-:root{
-    --nunito:'Nunito';
-    --inter:'Inter';
+:root {
+  --nunito: "Nunito";
+  --inter: "Inter";
 }
 
-body{
-    background-color: #FFF9EE;
+body {
+  background-color: #fff9ee;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-header,main,footer{
-    padding-left: 60px;
-    padding-right: 60px;
-    box-sizing: border-box;
+header,
+main,
+footer {
+  padding-left: 60px;
+  padding-right: 60px;
 }
 
-header{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    padding: 25px;
-    margin-left: 20px;
-    margin-right: 20px;
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  gap: 30px;
 }
 
 #logo {
-    display: flex;
-    flex-direction: column;
-
-} 
-
-#logo h2{
-    font-family: var(--nunito);
-    font-size: 24px;
-    font-weight:800;
-    line-height: 28.8px;
-    letter-spacing: 0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
 }
 
-#logo span{
-    font-size:12px;
-    font-weight:500;
-    font-style: medium;
-    font-family:var(--inter);
-    color:#5C6B61;
-    line-height: 18px;
-    letter-spacing: 0;
+#logo h2 {
+  font-family: var(--nunito);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 28.8px;
+  color: #254d40;
 }
 
-nav{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap:5rem;
+#logo span {
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--inter);
+  color: #5c6b61;
+  line-height: 18px;
 }
 
-nav a{
-    font-size:14px;
-    font-weight:500;
-    font-style: medium;
-    line-height: 21px;
-    font-family:var(--inter);
-    color:#254D40;
-    text-decoration: none;
-    letter-spacing: 0;
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
 }
 
-nav a:last-of-type{
-    margin-right:50px;
+nav a {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  font-family: var(--inter);
+  color: #254d40;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
-nav button{
-    font-family:var(--inter);
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    background-color: #254D40;
-    font-weight: 600;
-    font-size: 15px;
-    line-height: 21px;
-    letter-spacing: 0;
-    border:0;
-    color:white;
-    padding:10px;
-    border-radius:26px;
-    width:216px;
-    height:52px;
+nav button {
+  font-family: var(--inter);
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  background-color: #254d40;
+  font-weight: 600;
+  font-size: 15px;
+  border: 0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 26px;
+  width: 216px;
+  height: 52px;
+  cursor: pointer;
 }
 
-nav button:hover{
-    cursor: pointer;
+main {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  flex: 1;
 }
 
-
-
-main{
-    display: flex;
-    flex-direction: column;
-    margin-top: 30px;
+main a {
+  font-size: 14px;
+  font-family: var(--inter);
+  font-weight: 600;
+  color: #254d40;
+  text-decoration: none;
+  width: fit-content;
 }
 
-main a{
-    font-size:14px;
-    font-family:var(--inter);
-    font-weight: 600;
-    color:#254D40;
-    text-decoration: none;
-    width: 180px;
+main h1 {
+  margin-top: 40px;
+  margin-bottom: 50px;
+  font-family: var(--nunito);
+  font-weight: 800;
+  font-size: 48px;
+  color: #254d40;
 }
 
-main h1{
-    margin-top:100px;
-    font-family: var(--nunito);
-    font-weight: 800;
-    font-size: 48px;
-    color: #254D40;
+#container {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  flex: 1;
+  align-items: stretch;
 }
 
-#container{
-    display: flex;
-    flex-direction: row;    
+aside {
+  border-radius: 24px;
+  width: 65%;
+  display: flex;
+  padding: 32px;
+  flex-direction: column;
+  background-color: white;
+  min-width: 0;
 }
 
-aside{
-    border-radius: 24px;
-    display: flex;
+.head_of_aside {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.head_of_aside h2:first-child {
+  width: 65%;
+  font-size: 26px;
+  font-family: var(--nunito);
+  font-weight: 700;
+  color: #254d40;
+}
+
+.head_of_aside h2:last-child {
+  width: 35%;
+  font-size: 18px;
+  font-family: var(--nunito);
+  font-weight: 700;
+  color: #5c6b61;
+}
+
+.line {
+  background-color: #d7ddcf;
+  height: 1px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+aside span {
+  display: block;
+  font-family: var(--inter);
+  font-weight: 400;
+  font-size: 14px;
+  color: #5c6b61;
+}
+
+aside > div:last-child {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+aside form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.form_row {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.form_row label {
+  flex: 1;
+  min-width: 0;
+}
+
+aside label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: var(--inter);
+  font-size: 15px;
+  font-weight: 600;
+  color: #254d40;
+}
+
+aside input {
+  width: 100%;
+  height: 54px;
+  padding: 0 15px;
+  background-color: #fff9ee;
+  border: 1px solid #d7ddcf;
+  border-radius: 12px;
+  font-family: var(--inter);
+  font-size: 16px;
+  color: #254d40;
+}
+
+aside input::placeholder {
+  color: #5c6b61;
+}
+
+aside input:focus {
+  outline: none;
+  border-color: #254d40;
+}
+
+aside button {
+  background-color: #254d40;
+  color: white;
+  border: none;
+  border-radius: 26px;
+  padding: 16px 24px;
+  font-family: var(--inter);
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#inf {
+  flex: 1;
+  min-width: 0;
+  background-color: #e6ecde;
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+#inf h2 {
+  font-family: var(--nunito);
+  font-size: 34px;
+  font-weight: 800;
+  color: #254d40;
+  margin-bottom: 24px;
+}
+
+#inf > p {
+  font-family: var(--inter);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #5c6b61;
+}
+
+#inf ol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  flex: 1;
+  gap: 30px;
+  margin-top: 30px;
+  padding-left: 28px;
+}
+
+#inf li {
+  padding-left: 16px;
+  font-family: var(--nunito);
+  color: #a34f32;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+#inf li p {
+  font-family: var(--inter);
+  font-size: 19px;
+  font-weight: 600;
+  color: #254d40;
+  margin-bottom: 8px;
+}
+
+#inf li span {
+  display: block;
+  font-family: var(--inter);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5c6b61;
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #254d40;
+  color: white;
+  padding: 20px 60px;
+}
+
+footer #logo h2 {
+  color: white;
+}
+
+footer #logo span {
+  color: #d7ddcf;
+}
+
+footer p {
+  font-family: var(--inter);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-height: 950px) {
+  main {
+    margin-bottom: 20px;
+  }
+
+  main h1 {
+    margin-top: 25px;
+    margin-bottom: 30px;
+  }
+
+  aside,
+  #inf {
+    padding: 28px;
+  }
+
+  aside form {
+    gap: 18px;
+    margin-top: 20px;
+  }
+
+  aside input {
+    height: 50px;
+  }
+
+  aside label {
+    gap: 8px;
+  }
+
+  #inf ol {
+    gap: 24px;
+    margin-top: 24px;
+  }
+
+  footer {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+@media (max-height: 800px) {
+  header {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  main h1 {
+    font-size: 42px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+
+  aside,
+  #inf {
     padding: 20px;
-    flex-direction:column;
-    background-color: white;
+  }
+
+  aside form {
+    gap: 14px;
+    margin-top: 16px;
+  }
+
+  aside input {
+    height: 44px;
+  }
+
+  aside label {
+    font-size: 13px;
+  }
+
+  .line {
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+
+  #inf h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  #inf > p {
+    font-size: 16px;
+  }
+
+  #inf ol {
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  #inf li p {
+    font-size: 17px;
+  }
+
+  #inf li span {
+    font-size: 13px;
+  }
 }
 
-.head_of_aside{
-    align-items: center;
-    display: flex;
-    flex-direction: row;
-    gap:10rem;
+@media (max-width: 1300px) {
+  header,
+  main,
+  footer {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  nav {
+    gap: 25px;
+  }
+
+  nav button {
+    width: 180px;
+  }
+
+  #container {
+    gap: 25px;
+  }
 }
 
-.head_of_aside h2:first-child{
-    font-size:23px;
-    font-family: var(--nunito);
-    font-weight: 700;
-    font-style: bold;
-    color:#254D40;
+@media (max-width: 1000px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #container {
+    flex-direction: column;
+  }
+
+  aside,
+  #inf {
+    width: 100%;
+  }
+
+  main h1 {
+    font-size: 36px;
+  }
 }
 
-.head_of_aside h2:last-child{
-    font-size:16px;
-    font-family: var(--nunito);
-    font-weight: 700;
-    font-style: bold;
-    color:#254D40;
+@media (max-width: 500px) {
+  header,
+  main,
+  footer {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  nav button {
+    width: 150px;
+    height: 42px;
+  }
+
+  main h1 {
+    font-size: 30px;
+  }
+
+  .form_row {
+    flex-direction: column;
+  }
+
+  .head_of_aside {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .head_of_aside h2:first-child,
+  .head_of_aside h2:last-child {
+    width: 100%;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
 }
-
-.line{
-    background-color: #D7DDCF;
-    height:1px;
-}
-
-aside span{
-    font-family: var(--inter);
-    font-weight: 400;
-    font-size:13px;
-    color:#5C6B61;
-}
-
-
-
