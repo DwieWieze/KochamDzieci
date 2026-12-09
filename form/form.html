@@ -1,84 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Formularz rekrutacyjny</title>
-    <link rel="stylesheet" href="form.css">
-</head>
-<body>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+  <body>
     <header>
-        <div id="logo">
-            <h2>Przedszkole 6767</h2>
-            <span>Вінниця · Winnica, Ukraina</span>
-        </div>
-        <nav>
-            <a href="#">O przedszkolu</a>
-            <a href="#">Plan dnia</a>
-            <a href="#">Dla rodziców</a>
-            <a href="#">Kontakt</a>
-            <form action="form.html" method="get">
-                <button type="submit">Rekrutacja -&gt;</button>
-            </form>
-        </nav>
+      <div id="logo">
+        <h2>Przedszkole 6767</h2>
+        <span>Вінниця · Winnica, Ukraina</span>
+      </div>
+      <nav>
+        <a href="#">O przedszkolu</a>
+        <a href="#">Plan dnia</a>
+        <a href="#">Dla rodziców</a>
+        <a href="#">Kontakt</a>
+        <form action="form.html" method="get">
+          <button type="submit">Rekrutacja -&gt;</button>
+        </form>
+      </nav>
     </header>
 
     <main>
-        <a href="../Index/Index.html">&lt;- Wróć na stronę główną</a>
-        <h1>Pierwszy krok do nowej przygody</h1>
+      <a href="../Index/Index.html">&lt;- Wróć na stronę główną</a>
+      <h1>Pierwszy krok do nowej przygody</h1>
 
-        <div id="container">
-            <aside>
-                <div class="head_of_aside">
-                    <h2>01 Przykładowe zgłoszenie</h2>
-                    <h2>02 Potwierdzenie</h2>
-                </div>
-                <div class="line"></div>
-                <div>
-                    <span>Zapisz swoje dziecko do nas już dzisiaj.</span>
-                    <form action="../FormConfirmation/PotwierdzenieForm.html" method="get">
-                        <div>
-                            <label>
-                                Imię dziecka
-                                <input type="text" placeholder="Sofija">
-                            </label>
-                            <label>
-                                Wiek dziecka
-                                <input type="number" placeholder="4" min="1" max="7">
-                            </label>
-                        </div>
-                        <label>
-                            Imię i nazwisko rodzica / opiekuna
-                            <input type="text" placeholder="Ołena Kowalenko">
-                        </label>
-                        <label>
-                            Adres e-mail
-                            <input type="email" placeholder="rodzic@example.com">
-                        </label>
-                        <button type="submit">Zobacz potwierdzenie -></button>
-                    </form>
-                </div>
-            </aside>
+      <div id="container">
+        <aside>
+          <div class="head_of_aside">
+            <h2>01 Przykładowe zgłoszenie</h2>
+            <h2>02 Potwierdzenie</h2>
+          </div>
+          <div class="line"></div>
+          <div>
+            <span>Zapisz swoje dziecko do nas już dzisiaj.</span>
+            <form
+              action="../FormConfirmation/PotwierdzenieForm.html"
+              method="get"
+            >
+              <div class="form_row">
+                <label>
+                  Imię dziecka
+                  <input type="text" placeholder="Sofija" />
+                </label>
+                <label>
+                  Wiek dziecka
+                  <input type="number" placeholder="4" min="1" max="7" />
+                </label>
+              </div>
+              <label>
+                Imię i nazwisko rodzica / opiekuna
+                <input type="text" placeholder="Ołena Kowalenko" />
+              </label>
+              <label>
+                Adres e-mail
+                <input type="email" placeholder="rodzic@example.com" />
+              </label>
+              <button type="submit">Zobacz potwierdzenie -></button>
+            </form>
+          </div>
+        </aside>
 
-            <div id="inf">
-                <h2>Miło Was poznać</h2>
-                <p>Dobry początek to spokojna rozmowa. Ten prototyp pokazuje, jak może wyglądać proces zgłoszenia.</p>
-                <ol>
-                    <li>
-                        <p>Zobacz przykład</p>
-                        <span>Zapoznaj się z układem formularza.</span>
-                    </li>
-                    <li>
-                        <p>Przejdź dalej</p>
-                        <span>Sprawdź ekran potwierdzenia.</span>
-                    </li>
-                    <li>
-                        <p>Poznaj kolejne kroki</p>
-                        <span>Wróć do informacji o przedszkolu.</span>
-                    </li>
-                </ol>
-            </div>
+        <div id="inf">
+          <h2>Miło Was poznać</h2>
+          <p>
+            Dobry początek to spokojna rozmowa. Ten prototyp pokazuje, jak może
+            wyglądać proces zgłoszenia.
+          </p>
+          <ol>
+            <li>
+              <p>Zobacz przykład</p>
+              <span>Zapoznaj się z układem formularza.</span>
+            </li>
+            <li>
+              <p>Przejdź dalej</p>
+              <span>Sprawdź ekran potwierdzenia.</span>
+            </li>
+            <li>
+              <p>Poznaj kolejne kroki</p>
+              <span>Wróć do informacji o przedszkolu.</span>
+            </li>
+          </ol>
         </div>
+      </div>
     </main>
-</body>
+    <footer>
+      <div id="logo">
+        <h2>Przedszkole 6767</h2>
+        <span>Вінниця · Winnica, Ukraina</span>
+      </div>
+      <p>
+        Autorzy: <br />
+        Aleksander Pietrasiak, Denis Rodik
+      </p>
+    </footer>
+  </body>
 </html>

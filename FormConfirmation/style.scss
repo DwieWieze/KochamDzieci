@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
-$bg-color: #FFF9EE;
-$card-bg: #E7EDDF;
-$primary-color: #254D40;
+$bg-color: #fff9ee;
+$card-bg: #e7eddf;
+$primary-color: #254d40;
 $white: #ffffff;
-$font-main: 'Nunito', sans-serif;
-$font-secondary: 'Inter', sans-serif;
+$font-main: "Nunito", sans-serif;
+$font-secondary: "Inter", sans-serif;
 
 * {
   margin: 0;
@@ -16,6 +16,9 @@ $font-secondary: 'Inter', sans-serif;
 }
 
 body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background-color: $bg-color;
 
   a {
@@ -24,26 +27,34 @@ body {
 }
 
 header {
+  padding-left: 60px;
+  padding-right: 60px;
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  padding: 25px;
-  margin: 0 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  gap: 30px;
 
   #logo {
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
 
     h2 {
+      font-family: $font-main;
       font-size: 24px;
       font-weight: 800;
       line-height: 28.8px;
+      color: #254d40;
     }
 
     span {
       font-size: 12px;
       font-weight: 500;
+      font-family: $font-secondary;
+      color: #5c6b61;
       line-height: 18px;
     }
   }
@@ -52,29 +63,28 @@ header {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 5rem;
+    gap: 50px;
 
     a {
       font-size: 14px;
       font-weight: 500;
       line-height: 21px;
-      color: $primary-color;
-
-      &:last-of-type {
-        margin-right: 50px;
-      }
+      font-family: $font-secondary;
+      color: #254d40;
+      text-decoration: none;
+      white-space: nowrap;
     }
 
     button {
+      font-family: $font-secondary;
       display: flex;
-      justify-content: flex-start;
+      justify-content: start;
       align-items: center;
-      background-color: $primary-color;
+      background-color: #254d40;
       font-weight: 600;
       font-size: 15px;
-      line-height: 21px;
       border: 0;
-      color: $white;
+      color: white;
       padding: 10px 20px;
       border-radius: 26px;
       width: 216px;
@@ -85,6 +95,7 @@ header {
 }
 
 main {
+  flex: 1;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -96,16 +107,15 @@ main {
     text-align: center;
     font-size: 60px;
     max-width: 700px;
-    
   }
 
   .podpunkty {
     background-color: $card-bg;
     width: 100%;
-    max-width: 600px; 
-    border-radius: 24px; 
+    max-width: 600px;
+    border-radius: 24px;
     margin-top: 50px;
-    padding: 35px; 
+    padding: 35px;
 
     h3 {
       font-size: 27px;
@@ -155,12 +165,179 @@ main {
     }
   }
 }
-footer{
+
+footer {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-    background-color: #254D40;
-    color: white;
-    padding: 20px;
+  background-color: #254d40;
+  color: white;
+  padding: 20px 60px;
+
+  #logo {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+
+    h2 {
+      font-family: $font-main;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 28.8px;
+      color: white;
+    }
+
+    span {
+      font-family: $font-secondary;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 18px;
+      color: #d7ddcf;
+    }
+  }
+
+  p {
+    font-family: $font-secondary;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 1300px) {
+  header {
+    margin: 0;
+    padding-left: 30px;
+    padding-right: 30px;
+
+    nav {
+      gap: 25px;
+
+      a:last-of-type {
+        margin-right: 0;
+      }
+
+      button {
+        width: 180px;
+      }
+    }
+  }
+
+  main,
+  footer {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 1000px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+
+    nav {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  }
+
+  main {
+    h1 {
+      font-size: 48px;
+    }
+  }
+}
+
+@media (max-height: 950px) {
+  footer {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+@media (max-height: 800px) {
+  header {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  main {
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    h1 {
+      font-size: 48px;
+    }
+
+    .podpunkty {
+      margin-top: 25px;
+      padding: 25px;
+    }
+
+    .linki {
+      margin-top: 20px;
+    }
+  }
+
+  footer {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+@media (max-width: 500px) {
+  header,
+  main,
+  footer {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  header {
+    nav {
+      gap: 15px;
+
+      a {
+        font-size: 12px;
+      }
+
+      button {
+        width: 150px;
+        height: 42px;
+      }
+    }
+  }
+
+  main {
+    h1 {
+      font-size: 34px;
+    }
+
+    .podpunkty {
+      padding: 20px;
+      margin-top: 25px;
+
+      h3 {
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+
+    .linki {
+      flex-direction: column;
+      text-align: center;
+      gap: 12px;
+      margin-top: 25px;
+    }
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
 }
