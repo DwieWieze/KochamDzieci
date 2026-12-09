@@ -7,6 +7,15 @@
   font-family: "Nunito", sans-serif;
 }
 
+p, span {
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2 {
+  color: #254D40;
+  font-family: "Nunito", sans-serif;
+}
+
 body {
   background-color: #FFF9EE;
 }
@@ -167,6 +176,9 @@ main .drugi .right p {
   width: 320px;
   margin-left: 130px;
 }
+main .drugi .right h1 {
+  font-size: 46;
+}
 main .drugi .right ol {
   list-style-type: decimal-leading-zero;
   padding-left: 40px;
@@ -174,6 +186,75 @@ main .drugi .right ol {
 main .drugi .right li::marker {
   color: #A44930;
   font-weight: 700;
+}
+main .drugi .right li {
+  background-color: #FFF9EE;
+  border-radius: 26px;
+}
+main .drugi .right li p {
+  float: right;
+}
+main .drugi .right li:nth-child(1) {
+  margin-top: 30px;
+}
+main .drugi .left p:has(+ h1) {
+  background-color: transparent;
+  color: #A44930;
+}
+main .drugi .left h1 + p {
+  color: #5C6B61;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 20px 0 30px 40px;
+}
+main .trzeci {
+  background-color: #E7EDDF;
+}
+main .trzeci p:has(+ h2) {
+  color: #A44930;
+  font-family: "Inter", sans-serif;
+  margin: 50px 0 40px 40px;
+}
+main .trzeci h2 + p {
+  color: #5C6B61;
+  margin: 30px 0 20px 40px;
+}
+main .trzeci h2 {
+  font-family: "Nunito", sans-serif;
+  font-size: 56;
+  font-weight: 800;
+  color: #254D40;
+  margin: 0 0 0 40px;
+}
+main .trzeci .connector {
+  justify-content: center;
+  margin: 30px 0 0 0;
+}
+main .trzeci .connector div:nth-child(4) {
+  margin-right: 0;
+}
+main .trzeci .connector div {
+  width: 350px;
+  margin: 0 0 30px 0;
+  margin-right: 40px;
+  background-color: #FFF9EE;
+}
+main .trzeci .connector div p {
+  color: #A44930;
+}
+main .trzeci .connector div {
+  padding: 20px;
+  border-radius: 26px;
+}
+main .trzeci .connector div h3 {
+  color: #254D40;
+}
+main .trzeci .connector div span {
+  color: #5C6B61;
+  font-size: 12;
+}
+main .trzeci .connector div:nth-child(1) {
+  margin-left: 30px;
 }
 
 footer {
@@ -184,6 +265,4 @@ footer {
   background-color: #254D40;
   color: white;
   padding: 20px;
-}
-
-/*# sourceMappingURL=style.css.map */
+}/*# sourceMappingURL=style.css.map */

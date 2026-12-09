@@ -8,11 +8,20 @@ $white: #ffffff;
 $font-main: 'Nunito', sans-serif;
 $font-secondary: 'Inter', sans-serif;
 $Text-color: #5C6B61;
+$Index-text-color: #A44930;
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: $font-main;
+}
+p,span{
+  font-family: $font-secondary;
+
+}
+h1,h2{
+  color: $primary-color;
   font-family: $font-main;
 }
 
@@ -195,6 +204,9 @@ main{
           width: 320px;
           margin-left: 130px;
       }
+      h1{
+        font-size: 46;
+      }
       ol{
         list-style-type: decimal-leading-zero;
         padding-left: 40px;
@@ -203,13 +215,89 @@ main{
         color: #A44930;
         font-weight: 700;
       }
+      li{
+        background-color: $bg-color;
+        border-radius: 26px;
+        p{
+          float: right;
+        }
+      }
+      li:nth-child(1){
+        margin-top: 30px;
+      }
+      
+    }
+    .left{
+      p:has(+ h1){
+        background-color: transparent;
+        color: $Index-text-color;
+      }
+    h1 + p{
+    color: $Text-color;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 20px 0 30px 40px;
+  }
     }
 
 
 
 
 }
+  .trzeci{
+    background-color: $card-bg;
+    p:has(+h2){
+      color: $Index-text-color;
+      font-family: $font-secondary;
+      margin: 50px 0 40px 40px;
+    }
+    h2 + p{
+      color: $Text-color;
+      margin: 30px 0 20px 40px;
+    }
+    h2{
+      font-family: $font-main;
+      font-size: 56;
+      font-weight: 800;
+      color: $primary-color;
+      margin: 0 0 0 40px;
+    }
+    .connector{
+      justify-content: center;
+      margin: 30px 0 0 0;
+      div:nth-child(4){
+        margin-right: 0;
+      }
+      div{
+        width: 350px;
+        margin: 0 0 30px 0;
+        margin-right: 40px;
+        background-color: $bg-color;
+        p{
+          color: $Index-text-color;
+        }
+        
+        padding: 20px;
+        border-radius: 26px;
+        h3{
+          color: $primary-color;
+        }
+        span{
+          color: $Text-color;
+          font-size: 12;
+        }
+        
+      }
+      div:nth-child(1){
+        margin-left: 30px;
+      }
+      
 
+    }
+
+
+  }
+  
 }
 
 
