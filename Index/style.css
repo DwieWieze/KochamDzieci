@@ -3,7 +3,8 @@
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   font-family: "Nunito", sans-serif;
 }
 
@@ -19,52 +20,86 @@ h1, h2 {
 body {
   background-color: #FFF9EE;
 }
+
 body a {
   text-decoration: none;
 }
 
 header {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
   padding: 25px;
   margin: 0 20px;
 }
+
 header #logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: column;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
 }
+
 header #logo h2 {
   font-size: 24px;
   font-weight: 800;
   line-height: 28.8px;
 }
+
 header #logo span {
   font-size: 12px;
   font-weight: 500;
   line-height: 18px;
 }
+
 header nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: row;
-  align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   gap: 5rem;
 }
+
 header nav a {
   font-size: 14px;
   font-weight: 500;
   line-height: 21px;
   color: #254D40;
 }
+
 header nav a:last-of-type {
   margin-right: 50px;
 }
 
 .Przycisk {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  justify-content: flex-start;
-  align-items: center;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   background-color: #254D40;
   font-weight: 600;
   font-size: 15px;
@@ -78,8 +113,11 @@ header nav a:last-of-type {
 }
 
 main .connector {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
 }
+
 main p:has(+ h1) {
   color: #254D40;
   background-color: #E7EDDF;
@@ -92,20 +130,24 @@ main p:has(+ h1) {
   line-height: 12px;
   margin-left: 40px;
 }
+
 main h1 {
   color: #254D40;
   font-size: 76px;
   margin-left: 40px;
 }
+
 main h1 + p {
   color: #5C6B61;
   font-size: 18px;
   line-height: 24px;
   margin-left: 40px;
 }
+
 main .left {
   width: 50%;
 }
+
 main .right p {
   background-color: #F4C85A;
   color: #254D40;
@@ -114,61 +156,85 @@ main .right p {
   width: 320px;
   margin-left: 130px;
 }
+
 main .right .ilustracja {
   width: 100%;
   max-width: 614px;
   height: auto;
 }
+
 main .formularzowy {
   background-color: #ffffff;
   color: #254D40;
   border: 1px solid rgba(37, 77, 64, 0.2);
   padding: 20px;
 }
+
 main .linki {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
   gap: 20px;
   margin-top: 40px;
   padding-left: 40px;
 }
+
 main .linki a {
   padding: 15px 28px;
   border-radius: 26px;
   font-weight: 600;
   font-size: 15px;
   display: inline-block;
+  -webkit-transition: opacity 0.2s ease;
   transition: opacity 0.2s ease;
 }
+
 main .linki a:hover {
   opacity: 0.9;
 }
+
 main #banner {
   margin-top: 20px;
   background-color: #254D40;
   padding: 40px 0 40px 0;
   color: #FFF9EE;
 }
+
 main #banner ol {
   list-style-type: decimal-leading-zero;
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
 }
+
 main #banner li {
   padding-left: 20px;
 }
+
 main #banner li:first-child {
   margin-left: 150px;
   margin-right: -150px;
 }
+
 main #banner li:last-child {
   margin-right: 150px;
   margin-left: -150px;
 }
+
 main #banner ol li::marker {
   color: #F4C85A;
 }
+
 main .drugi .right p {
   background-color: transparent;
   color: #254D40;
@@ -176,49 +242,62 @@ main .drugi .right p {
   width: 320px;
   margin-left: 130px;
 }
+
 main .drugi .right h1 {
   font-size: 46;
 }
+
 main .drugi .right ol {
   list-style-type: decimal-leading-zero;
   padding-left: 40px;
 }
+
 main .drugi .right li::marker {
   color: #A44930;
   font-weight: 700;
 }
+
 main .drugi .right li {
   background-color: #FFF9EE;
   border-radius: 26px;
 }
+
 main .drugi .right li p {
   float: right;
 }
+
 main .drugi .right li:nth-child(1) {
   margin-top: 30px;
 }
+
 main .drugi .left p:has(+ h1) {
   background-color: transparent;
   color: #A44930;
 }
+
 main .drugi .left h1 + p {
   color: #5C6B61;
   font-size: 18px;
   line-height: 24px;
   margin: 20px 0 30px 40px;
 }
+
 main .trzeci {
   background-color: #E7EDDF;
 }
+
 main .trzeci p:has(+ h2) {
   color: #A44930;
   font-family: "Inter", sans-serif;
   margin: 50px 0 40px 40px;
+  padding-top: 30px;
 }
+
 main .trzeci h2 + p {
   color: #5C6B61;
   margin: 30px 0 20px 40px;
 }
+
 main .trzeci h2 {
   font-family: "Nunito", sans-serif;
   font-size: 56;
@@ -226,43 +305,219 @@ main .trzeci h2 {
   color: #254D40;
   margin: 0 0 0 40px;
 }
+
 main .trzeci .connector {
-  justify-content: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
   margin: 30px 0 0 0;
 }
+
 main .trzeci .connector div:nth-child(4) {
   margin-right: 0;
 }
+
 main .trzeci .connector div {
   width: 350px;
   margin: 0 0 30px 0;
   margin-right: 40px;
   background-color: #FFF9EE;
-}
-main .trzeci .connector div p {
-  color: #A44930;
-}
-main .trzeci .connector div {
   padding: 20px;
   border-radius: 26px;
 }
+
+main .trzeci .connector div p {
+  color: #A44930;
+}
+
 main .trzeci .connector div h3 {
   color: #254D40;
 }
+
 main .trzeci .connector div span {
   color: #5C6B61;
   font-size: 12;
 }
+
 main .trzeci .connector div:nth-child(1) {
   margin-left: 30px;
 }
 
-footer {
+main .etykieta {
+  color: #A44930;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0 0 10px 40px;
+}
+
+main .czwarty {
+  padding: 50px 0 30px;
+}
+
+main .czwarty h2 {
+  font-size: 36px;
+  margin: 0 0 30px 40px;
+}
+
+main .czwarty .karty {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
+  gap: 20px;
+  padding: 0 40px;
+}
+
+main .czwarty .karta {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  padding: 20px;
+  border-radius: 26px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+}
+
+main .czwarty .karta p {
+  font-size: 10px;
+  font-weight: 700;
+  color: #A44930;
+}
+
+main .czwarty .karta h3 {
+  color: #254D40;
+  font-size: 18px;
+}
+
+main .czwarty .karta span {
+  color: #5C6B61;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+main .czwarty .karta a {
+  color: #254D40;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: auto;
+}
+
+main .czwarty .karta--fiolet {
+  background-color: #E4DDF3;
+}
+
+main .czwarty .karta--zielona {
+  background-color: #E7EDDF;
+}
+
+main .czwarty .karta--brzoskwinia {
+  background-color: #FBE9CF;
+}
+
+main .piaty {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 60px;
+  padding: 30px 40px 50px;
+}
+
+main .piaty__lewa {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+
+main .piaty__lewa h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+main .piaty__lewa span {
+  color: #5C6B61;
+  font-size: 12px;
+}
+
+main .piaty__prawa {
+  -webkit-box-flex: 1.5;
+      -ms-flex: 1.5;
+          flex: 1.5;
+}
+
+main .piaty .faq {
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(37, 77, 64, 0.2);
+}
+
+main .piaty .faq h3 {
+  color: #254D40;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+main .piaty .faq span {
+  color: #5C6B61;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+main .cta {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background-color: #F4C85A;
+  border-radius: 26px;
+  margin: 0 40px 40px;
+  padding: 40px;
+}
+
+main .cta h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+main .cta span {
+  color: #254D40;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+main .cta .Przycisk {
+  width: auto;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  padding: 10px 24px;
+}
+
+footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
   background-color: #254D40;
   color: white;
   padding: 20px;
-}/*# sourceMappingURL=style.css.map */
+}
+/*# sourceMappingURL=style.css.map */
