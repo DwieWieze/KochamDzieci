@@ -1,12 +1,7 @@
--- Baza danych dziennika Przedszkola nr 6767
--- Import: phpMyAdmin -> Importuj -> wybierz ten plik -> Wykonaj
--- Hasło do wszystkich kont testowych: haslo123
-
 DROP DATABASE IF EXISTS przedszkole;
 CREATE DATABASE przedszkole CHARACTER SET utf8mb4 COLLATE utf8mb4_polish_ci;
 USE przedszkole;
 
--- Konta: rodzice i nauczyciele
 CREATE TABLE uzytkownicy (
     id INT AUTO_INCREMENT PRIMARY KEY,
     email VARCHAR(100) NOT NULL UNIQUE,
@@ -18,7 +13,6 @@ CREATE TABLE uzytkownicy (
     rola ENUM('rodzic', 'nauczyciel') NOT NULL
 );
 
--- Grupy przedszkolne, każda ma jednego wychowawcę
 CREATE TABLE grupy (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nazwa VARCHAR(50) NOT NULL,
@@ -28,7 +22,6 @@ CREATE TABLE grupy (
     FOREIGN KEY (id_nauczyciela) REFERENCES uzytkownicy(id)
 );
 
--- Dzieci, każde w jednej grupie i z jednym kontem rodzica
 CREATE TABLE dzieci (
     id INT AUTO_INCREMENT PRIMARY KEY,
     imie VARCHAR(50) NOT NULL,
@@ -43,7 +36,6 @@ CREATE TABLE dzieci (
     FOREIGN KEY (id_rodzica) REFERENCES uzytkownicy(id)
 );
 
--- Obecności: jeden wpis na dziecko na dzień
 CREATE TABLE obecnosci (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_dziecka INT NOT NULL,
@@ -55,7 +47,6 @@ CREATE TABLE obecnosci (
     FOREIGN KEY (id_dziecka) REFERENCES dzieci(id) ON DELETE CASCADE
 );
 
--- Nauczyciele (id 1-3) i rodzice (id 4-15)
 INSERT INTO uzytkownicy (id, email, haslo, imie, imie_wolacz, nazwisko, telefon, rola) VALUES
 (1, 'anna.melnyk@example.com', '$6$H1j1d48qx6dE8o25$6QYpDd/PVn6lGcMT9aGKCWlwvICez4yipWZZ36AXcuUCecVx6u1trC4RTXhmWetdrvR5UBThDVK67ZNoRq3CH/', 'Anna', 'Anno', 'Melnyk', '+380 67 111 22 01', 'nauczyciel'),
 (2, 'iryna.bondarenko@example.com', '$6$xOI7wM8IIw.MGRk4$lIajyudKqsZOJVYlNXRmyn7honfo7GrWIrtt063pRRuIbb1tjWgWT0gqthlQSsW5LtuRaz7m5/6/sMDGRIPKd1', 'Iryna', 'Iryno', 'Bondarenko', '+380 67 111 22 02', 'nauczyciel'),
@@ -98,7 +89,6 @@ INSERT INTO dzieci (id, imie, nazwisko, data_urodzenia, id_grupy, id_rodzica, al
 (17, 'Jarosław', 'Łysenko', '2020-11-11', 3, 8, NULL, 'mama', '16:30'),
 (18, 'Ewa', 'Krawczenko', '2020-07-04', 3, 14, 'Truskawki', 'tata', '16:30');
 
--- Obecności z grudnia 2026 (dni robocze 1-11 grudnia), wszyscy obecni
 INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '2026-12-01', 'obecny', '08:05' FROM dzieci;
 INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '2026-12-02', 'obecny', '07:58' FROM dzieci;
 INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '2026-12-03', 'obecny', '08:10' FROM dzieci;
@@ -109,13 +99,11 @@ INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '
 INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '2026-12-10', 'obecny', '08:07' FROM dzieci;
 INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia) SELECT id, '2026-12-11', 'obecny', '08:01' FROM dzieci;
 
--- Kilka nieobecności
 UPDATE obecnosci SET status = 'nieobecny', godzina_przyjscia = NULL, powod = 'Przeziębienie' WHERE id_dziecka = 3 AND data IN ('2026-12-07', '2026-12-08');
 UPDATE obecnosci SET status = 'nieobecny', godzina_przyjscia = NULL, powod = 'Wizyta u lekarza' WHERE id_dziecka = 10 AND data = '2026-12-03';
 UPDATE obecnosci SET status = 'nieobecny', godzina_przyjscia = NULL, powod = 'Choroba' WHERE id_dziecka = 16 AND data IN ('2026-12-09', '2026-12-10', '2026-12-11');
 UPDATE obecnosci SET status = 'nieobecny', godzina_przyjscia = NULL, powod = 'Wyjazd rodzinny' WHERE id_dziecka = 13 AND data = '2026-12-04';
 
--- Nieobecność zgłoszona przez rodzica na przyszły tydzień
 INSERT INTO obecnosci (id_dziecka, data, status, powod) VALUES
 (4, '2026-12-14', 'nieobecny', 'Sprawy rodzinne'),
 (4, '2026-12-15', 'nieobecny', 'Sprawy rodzinne');

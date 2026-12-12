@@ -2,12 +2,19 @@
 include '../baza/sesja.php';
 $strona = 'mojdzien';
 
+$plan = [
+    ['08:00', 'Dzień dobry!', 'Swobodna zabawa i śniadanie'],
+    ['09:00', 'Zimowa pracownia', 'Tworzymy śnieżynki z papieru'],
+    ['11:00', 'Ruch i natura', 'Spacer i obserwowanie zimy'],
+    ['13:00', 'Chwila odpoczynku', 'Bajka, relaks i spokojne zabawy'],
+];
+$koniec_planu = '14:30';
+$teraz = date('H:i');
+
 if ($rodzic) {
-    // Dzisiejsza obecność wybranego dziecka
     $wynik = mysqli_query($polaczenie, "SELECT * FROM obecnosci WHERE id_dziecka = " . $dziecko['id'] . " AND data = '$dzis'");
     $obecnosc = mysqli_fetch_assoc($wynik);
 } else {
-    // Ile dzieci z grupy jest dziś obecnych, a ile nie
     $wynik = mysqli_query($polaczenie, "SELECT obecnosci.status FROM obecnosci
         JOIN dzieci ON dzieci.id = obecnosci.id_dziecka
         WHERE dzieci.id_grupy = " . $grupa['id'] . " AND obecnosci.data = '$dzis'");
@@ -116,38 +123,26 @@ if ($rodzic) {
                 <div class="left">
                     <div class="plan">
                         <h2>Małe przygody dzisiaj</h2>
+<?php foreach ($plan as $i => $punkt) { ?>
+<?php
+    $nastepny = $plan[$i + 1][0] ?? $koniec_planu;
+    if ($teraz >= $nastepny) {
+        $status = 'Za nami';
+    } else if ($teraz >= $punkt[0]) {
+        $status = 'Teraz';
+    } else {
+        $status = 'Przed nami';
+    }
+?>
                         <div class="connector">
-                            <p>08:00</p>
+                            <p><?php echo $punkt[0]; ?></p>
                             <div>
-                                <h3>Dzień dobry!</h3>
-                                <span>Swobodna zabawa i śniadanie</span>
+                                <h3><?php echo $punkt[1]; ?></h3>
+                                <span><?php echo $punkt[2]; ?></span>
                             </div>
-                            <span class="status">Za nami</span>
+                            <span class="status<?php if ($status == 'Teraz') echo ' teraz'; ?>"><?php echo $status; ?></span>
                         </div>
-                        <div class="connector">
-                            <p>09:00</p>
-                            <div>
-                                <h3>Zimowa pracownia</h3>
-                                <span>Tworzymy śnieżynki z papieru</span>
-                            </div>
-                            <span class="status teraz">Teraz</span>
-                        </div>
-                        <div class="connector">
-                            <p>11:00</p>
-                            <div>
-                                <h3>Ruch i natura</h3>
-                                <span>Spacer i obserwowanie zimy</span>
-                            </div>
-                            <span class="status">Przed nami</span>
-                        </div>
-                        <div class="connector">
-                            <p>13:00</p>
-                            <div>
-                                <h3>Chwila odpoczynku</h3>
-                                <span>Bajka, relaks i spokojne zabawy</span>
-                            </div>
-                            <span class="status">Przed nami</span>
-                        </div>
+<?php } ?>
                     </div>
                     <div class="ogloszenie">
                         <p>WARTO PAMIĘTAĆ · 11 GRUDNIA</p>

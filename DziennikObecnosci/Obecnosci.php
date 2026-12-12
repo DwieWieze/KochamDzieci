@@ -4,7 +4,6 @@ $strona = 'obecnosci';
 $komunikat = '';
 
 if ($rodzic) {
-    // Rodzic zgłasza nieobecność dziecka (od - do)
     if (isset($_POST['od'])) {
         $od = strtotime($_POST['od']);
         $do = strtotime($_POST['do']);
@@ -20,7 +19,6 @@ if ($rodzic) {
             $zapytanie = mysqli_prepare($polaczenie, "INSERT INTO obecnosci (id_dziecka, data, status, powod)
                 VALUES (?, ?, 'nieobecny', ?)
                 ON DUPLICATE KEY UPDATE status = 'nieobecny', godzina_przyjscia = NULL, powod = ?");
-            // Zapisujemy każdy dzień roboczy z zakresu
             for ($dzien = $od; $dzien <= $do; $dzien = strtotime('+1 day', $dzien)) {
                 if (date('N', $dzien) < 6) {
                     $data = date('Y-m-d', $dzien);
@@ -32,7 +30,6 @@ if ($rodzic) {
         }
     }
 
-    // Który miesiąc pokazać: z adresu (?m=2026-11) albo bieżący
     $pierwszy_dzien = false;
     if (isset($_GET['m'])) {
         $pierwszy_dzien = strtotime($_GET['m'] . '-01');
@@ -46,11 +43,9 @@ if ($rodzic) {
     $nastepny = date('Y-m', strtotime('+1 month', $pierwszy_dzien));
     $ten_miesiac = date('Y-m', $pierwszy_dzien) == date('Y-m');
 
-    // Dzisiejszy wpis dziecka
     $wynik = mysqli_query($polaczenie, "SELECT * FROM obecnosci WHERE id_dziecka = " . $dziecko['id'] . " AND data = '$dzis'");
     $dzisiaj = mysqli_fetch_assoc($wynik);
 
-    // Wpisy dziecka z wybranego miesiąca
     $wynik = mysqli_query($polaczenie, "SELECT * FROM obecnosci WHERE id_dziecka = " . $dziecko['id'] . "
         AND YEAR(data) = $rok AND MONTH(data) = $miesiac");
     $wpisy = [];
@@ -65,12 +60,10 @@ if ($rodzic) {
         }
     }
 } else {
-    // Nauczyciel zapisuje obecności całej grupy na dziś
     if (isset($_POST['status'])) {
         $zapytanie = mysqli_prepare($polaczenie, "INSERT INTO obecnosci (id_dziecka, data, status, godzina_przyjscia)
             VALUES (?, ?, ?, ?)
             ON DUPLICATE KEY UPDATE status = ?, godzina_przyjscia = ?");
-        // Bierzemy tylko dzieci z grupy tego nauczyciela
         foreach ($dzieci as $d) {
             $status = $_POST['status'][$d['id']] ?? '';
             if ($status != 'obecny' && $status != 'nieobecny') {
@@ -86,7 +79,6 @@ if ($rodzic) {
         $komunikat = 'Obecności zapisane.';
     }
 
-    // Dzisiejsze wpisy dzieci z grupy
     $wynik = mysqli_query($polaczenie, "SELECT obecnosci.* FROM obecnosci
         JOIN dzieci ON dzieci.id = obecnosci.id_dziecka
         WHERE dzieci.id_grupy = " . $grupa['id'] . " AND obecnosci.data = '$dzis'");
@@ -102,7 +94,6 @@ if ($rodzic) {
         }
     }
 
-    // Nieobecności zgłoszone na dziś i na kolejne dni
     $wynik = mysqli_query($polaczenie, "SELECT dzieci.imie, dzieci.nazwisko, obecnosci.data, obecnosci.powod FROM obecnosci
         JOIN dzieci ON dzieci.id = obecnosci.id_dziecka
         WHERE dzieci.id_grupy = " . $grupa['id'] . " AND obecnosci.status = 'nieobecny' AND obecnosci.data >= '$dzis'
@@ -177,12 +168,10 @@ if ($rodzic) {
                         </div>
                         <div class="connector">
 <?php
-// Puste pola przed pierwszym dniem miesiąca
 $pierwszy = date('N', mktime(0, 0, 0, $miesiac, 1, $rok));
 for ($i = 1; $i < $pierwszy; $i++) {
     echo '                            <div class="pusty"></div>' . "\n";
 }
-// Dni miesiąca, po niedzieli nowy wiersz
 $ile_dni = date('t', mktime(0, 0, 0, $miesiac, 1, $rok));
 for ($dzien = 1; $dzien <= $ile_dni; $dzien++) {
     $dzien_tygodnia = date('N', mktime(0, 0, 0, $miesiac, $dzien, $rok));

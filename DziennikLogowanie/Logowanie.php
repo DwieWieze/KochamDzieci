@@ -1,7 +1,6 @@
 <?php
 session_start();
 
-// Kto jest już zalogowany, od razu idzie do dziennika
 if (isset($_SESSION['id_uzytkownika'])) {
     header('Location: ../DziennikMojDzien/MojDzien.php');
     exit;
@@ -16,7 +15,6 @@ if (isset($_POST['email'])) {
     $email = trim($_POST['email']);
     $haslo = $_POST['haslo'] ?? '';
 
-    // Zapytanie przygotowane, żeby nikt nie wpisał kodu SQL w pole e-mail
     $zapytanie = mysqli_prepare($polaczenie, "SELECT id, haslo FROM uzytkownicy WHERE email = ?");
     mysqli_stmt_bind_param($zapytanie, 's', $email);
     mysqli_stmt_execute($zapytanie);

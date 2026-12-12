@@ -1,6 +1,3 @@
-<?php
-// Menu boczne dziennika. Przed include ustaw $strona, np. $strona = 'obecnosci';
-?>
         <aside>
             <div class="menu">
 <?php if ($rodzic) { ?>

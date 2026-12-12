@@ -1,6 +1,4 @@
 <?php
-// Dołączany na górze każdej strony dziennika.
-// Sprawdza, czy ktoś jest zalogowany, i pobiera jego dane z bazy.
 session_start();
 
 if (!isset($_SESSION['id_uzytkownika'])) {
@@ -9,7 +7,7 @@ if (!isset($_SESSION['id_uzytkownika'])) {
 }
 
 include '../baza/polaczenie.php';
-date_default_timezone_set('Europe/Kyiv');
+date_default_timezone_set('Europe/Warsaw');
 
 $id_uzytkownika = (int)$_SESSION['id_uzytkownika'];
 $wynik = mysqli_query($polaczenie, "SELECT * FROM uzytkownicy WHERE id = $id_uzytkownika");
@@ -24,7 +22,6 @@ if (!$uzytkownik) {
 $rodzic = $uzytkownik['rola'] == 'rodzic';
 
 if ($rodzic) {
-    // Rodzic widzi tylko swoje dzieci
     $wynik = mysqli_query($polaczenie, "SELECT dzieci.*, grupy.nazwa AS grupa
         FROM dzieci JOIN grupy ON grupy.id = dzieci.id_grupy
         WHERE dzieci.id_rodzica = $id_uzytkownika ORDER BY dzieci.data_urodzenia DESC");
@@ -34,8 +31,6 @@ if ($rodzic) {
         die('Do tego konta nie jest przypisane żadne dziecko.');
     }
 
-    // Które dziecko pokazać: z adresu (?dziecko=13), z sesji albo pierwsze.
-    // Szukamy tylko wśród dzieci tego rodzica, więc cudzego dziecka nie da się otworzyć.
     if (isset($_GET['dziecko'])) {
         $_SESSION['dziecko'] = (int)$_GET['dziecko'];
     }
@@ -48,7 +43,6 @@ if ($rodzic) {
         }
     }
 } else {
-    // Nauczyciel widzi swoją grupę i wszystkie dzieci w niej
     $wynik = mysqli_query($polaczenie, "SELECT * FROM grupy WHERE id_nauczyciela = $id_uzytkownika");
     $grupa = mysqli_fetch_assoc($wynik);
 
@@ -60,14 +54,12 @@ if ($rodzic) {
     $dzieci = mysqli_fetch_all($wynik, MYSQLI_ASSOC);
 }
 
-// Daty po polsku
 $dni_tygodnia = ['', 'PONIEDZIAŁEK', 'WTOREK', 'ŚRODA', 'CZWARTEK', 'PIĄTEK', 'SOBOTA', 'NIEDZIELA'];
 $miesiace = ['', 'stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 $miesiace_nazwy = ['', 'Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec', 'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień'];
 $dzis = date('Y-m-d');
 $dzis_tekst = date('j') . ' ' . $miesiace[date('n')] . ' ' . date('Y');
 
-// Wiek dziecka, np. "4 lata" albo "5 lat"
 function wiek($data_urodzenia)
 {
     $lata = date_diff(date_create($data_urodzenia), date_create('today'))->y;
@@ -77,7 +69,6 @@ function wiek($data_urodzenia)
     return $lata . ' lat';
 }
 
-// Skrót, żeby nie pisać za każdym razem htmlspecialchars
 function e($tekst)
 {
     return htmlspecialchars($tekst ?? '');

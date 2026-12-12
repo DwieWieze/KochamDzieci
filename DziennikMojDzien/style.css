@@ -260,6 +260,7 @@ main .plan .connector {
   gap: 16px;
 }
 main .plan .connector p {
+  min-width: 44px;
   color: #5C6B61;
   font-size: 13px;
   font-weight: 600;

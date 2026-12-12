@@ -1,5 +1,4 @@
 <?php
-// Połączenie z bazą danych (XAMPP: użytkownik root, bez hasła)
 try {
     $polaczenie = mysqli_connect('localhost', 'root', '', 'przedszkole');
 } catch (Exception $blad) {
