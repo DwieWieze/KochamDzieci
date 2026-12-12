@@ -1,0 +1,198 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+
+p, span {
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2, h3, h4 {
+  color: #254D40;
+  font-family: "Nunito", sans-serif;
+}
+
+body {
+  background-color: #FFF9EE;
+}
+
+.connector {
+  display: flex;
+}
+
+.Przycisk {
+  background-color: #254D40;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+}
+header .logo {
+  display: flex;
+  flex-direction: column;
+}
+header .logo h2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 33.6px;
+}
+header .logo span {
+  color: #5C6B61;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 15.4px;
+}
+header .pokazowa {
+  background-color: #E7EDDF;
+  color: #254D40;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+main {
+  padding: 80px 160px;
+}
+main .connector {
+  gap: 80px;
+}
+main .left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 520px;
+  height: 600px;
+  background-color: #E7EDDF;
+  padding: 48px;
+  border-radius: 28px;
+}
+main .left p {
+  color: #A44930;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+main .left h1 {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 58px;
+  margin-bottom: 20px;
+}
+main .left span {
+  display: block;
+  width: 380px;
+  color: #5C6B61;
+  font-size: 16px;
+  line-height: 24px;
+}
+main .pod_reka {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 20px;
+}
+main .pod_reka h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+main .pod_reka span {
+  width: 300px;
+  font-size: 12px;
+  line-height: 18px;
+}
+main .pod_reka p {
+  background-color: #F6CD59;
+  color: #254D40;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 8px 16px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  border-radius: 15px;
+}
+main .right {
+  display: flex;
+  flex-direction: column;
+  width: 520px;
+  height: 600px;
+  background-color: #ffffff;
+  padding: 48px;
+  border: 1px solid #E7EDDF;
+  border-radius: 28px;
+}
+main .right h1 {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 50px;
+}
+main .right span {
+  color: #5C6B61;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+main .right form {
+  display: flex;
+  flex-direction: column;
+}
+main .right label {
+  color: #254D40;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+main .right input {
+  height: 56px;
+  color: #254D40;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  padding: 0 16px;
+  margin-bottom: 20px;
+  border: 1px solid #E7EDDF;
+  border-radius: 14px;
+}
+main .right .blad {
+  color: #A44930;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+main .right .Przycisk {
+  height: 56px;
+  margin-top: 12px;
+  border-radius: 28px;
+}
+main .pokazowe_konta {
+  background-color: #E7EDDF;
+  padding: 16px 20px;
+  margin-top: 32px;
+  border-radius: 16px;
+}
+main .pokazowe_konta h4 {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+main .pokazowe_konta span {
+  display: block;
+  font-size: 11px;
+  line-height: 17px;
+  margin-bottom: 0;
+}/*# sourceMappingURL=style.css.map */

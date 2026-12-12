@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+$bg-color: #FFF9EE;
+$card-bg: #E7EDDF;
+$primary-color: #254D40;
+$white: #ffffff;
+$font-main: 'Nunito', sans-serif;
+$font-secondary: 'Inter', sans-serif;
+$Text-color: #5C6B61;
+$Index-text-color: #A44930;
+$yellow: #F6CD59;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-main;
+}
+p,span{
+  font-family: $font-secondary;
+}
+h1,h2,h3,h4{
+  color: $primary-color;
+  font-family: $font-main;
+}
+
+body {
+  background-color: $bg-color;
+
+  a {
+    text-decoration: none;
+  }
+}
+.connector{
+  display: flex;
+}
+.Przycisk{
+  background-color: $primary-color;
+  color: $bg-color;
+  font-family: $font-secondary;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  padding: 9px 16px;
+  border-radius: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 33.6px;
+    }
+
+    span {
+      color: $Text-color;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 15.4px;
+    }
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    span{
+      color: $primary-color;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    a{
+      color: $primary-color;
+      font-family: $font-secondary;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .Przycisk{
+      color: $white;
+    }
+    .pokazowa{
+      background-color: $card-bg;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 20px;
+    }
+  }
+}
+
+.panel{
+  display: flex;
+
+  aside{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 260px;
+    height: 860px;
+    padding: 32px 24px;
+
+    .menu{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      p{
+        color: $Text-color;
+        font-size: 10px;
+        font-weight: 600;
+      }
+      a{
+        display: flex;
+        justify-content: space-between;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 19.6px;
+        padding: 14px;
+        border-radius: 14px;
+
+        span{
+          font-size: 13px;
+          font-weight: 600;
+        }
+      }
+      .wybrany{
+        background-color: $primary-color;
+        color: $bg-color;
+        font-weight: 600;
+      }
+    }
+    .dziecko{
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      background-color: $card-bg;
+      padding: 16px;
+      border-radius: 16px;
+
+      h3{
+        font-size: 17px;
+        font-weight: 800;
+        line-height: 23.8px;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+        line-height: 16.8px;
+      }
+    }
+    .pomoc{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 4px;
+
+      h4{
+        font-size: 14px;
+        font-weight: 700;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+        line-height: 16.8px;
+      }
+    }
+  }
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 1180px;
+  padding: 32px 40px;
+
+  .connector{
+    gap: 24px;
+  }
+  .powitanie{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h1{
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 50.4px;
+      margin-bottom: 3px;
+    }
+    span{
+      color: $Text-color;
+      font-size: 15px;
+      line-height: 21px;
+    }
+    .Przycisk{
+      color: $white;
+      padding: 14px 18px;
+      border-radius: 24px;
+    }
+  }
+  .lista{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 348px;
+    background-color: $white;
+    padding: 20px;
+    border-radius: 22px;
+
+    .zakladki{
+      display: flex;
+      gap: 16px;
+      padding: 0 2px;
+      margin-bottom: 4px;
+
+      a{
+        color: $Text-color;
+        font-family: $font-secondary;
+        font-size: 12px;
+        font-weight: 500;
+      }
+      .wybrana{
+        color: $primary-color;
+        font-weight: 600;
+      }
+    }
+    .wiadomosc{
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background-color: $bg-color;
+      padding: 16px;
+      border-radius: 16px;
+
+      .connector{
+        justify-content: space-between;
+        align-items: center;
+      }
+      p{
+        color: $primary-color;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      h3{
+        font-size: 18px;
+        font-weight: 800;
+        line-height: 25px;
+        margin-top: 4px;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+        line-height: 16.8px;
+      }
+      .czas{
+        font-size: 10px;
+      }
+      .nowa{
+        color: $primary-color;
+        font-size: 10px;
+        font-weight: 600;
+      }
+    }
+    .otwarta{
+      background-color: $card-bg;
+    }
+    .info{
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 4px 2px;
+
+      h4{
+        font-size: 13px;
+        font-weight: 700;
+      }
+      span{
+        color: $Text-color;
+        font-size: 11px;
+        line-height: 15.4px;
+      }
+    }
+  }
+  .rozmowa{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 728px;
+    height: 619px;
+    background-color: $white;
+    padding: 28px;
+    border-radius: 22px;
+
+    .temat{
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+
+      h2{
+        font-size: 26px;
+        font-weight: 800;
+        line-height: 36.4px;
+      }
+      span{
+        color: $Text-color;
+        font-size: 13px;
+      }
+    }
+    .dzien{
+      color: $Text-color;
+      font-size: 10px;
+      font-weight: 600;
+    }
+    .dymek{
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background-color: $card-bg;
+      padding: 20px;
+      border-radius: 20px;
+
+      p{
+        color: $Text-color;
+        font-size: 11px;
+        font-weight: 600;
+      }
+      span{
+        color: $primary-color;
+        font-size: 15px;
+        line-height: 22px;
+      }
+      .przeczytano{
+        font-size: 10px;
+        font-weight: 400;
+      }
+    }
+    .moj{
+      background-color: $bg-color;
+    }
+    .odpowiedz{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background-color: $bg-color;
+      padding: 18px 16px;
+      border-radius: 20px;
+
+      input{
+        background-color: $bg-color;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 14px;
+        border: none;
+        outline: none;
+      }
+      .connector{
+        justify-content: space-between;
+        align-items: center;
+      }
+      span{
+        color: $Text-color;
+        font-size: 11px;
+      }
+      .Przycisk{
+        color: $white;
+        border: none;
+        padding: 10px 14px;
+        cursor: pointer;
+      }
+    }
+  }
+}

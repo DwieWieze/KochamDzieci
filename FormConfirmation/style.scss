@@ -75,6 +75,14 @@ header {
       white-space: nowrap;
     }
 
+    .dziennik {
+      background-color: #e7eddf;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 22px;
+      border-radius: 26px;
+    }
+
     button {
       font-family: $font-secondary;
       display: flex;

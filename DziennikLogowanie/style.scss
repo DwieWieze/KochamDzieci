@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+$bg-color: #FFF9EE;
+$card-bg: #E7EDDF;
+$primary-color: #254D40;
+$white: #ffffff;
+$font-main: 'Nunito', sans-serif;
+$font-secondary: 'Inter', sans-serif;
+$Text-color: #5C6B61;
+$Index-text-color: #A44930;
+$yellow: #F6CD59;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-main;
+}
+p,span{
+  font-family: $font-secondary;
+}
+h1,h2,h3,h4{
+  color: $primary-color;
+  font-family: $font-main;
+}
+
+body {
+  background-color: $bg-color;
+}
+.connector{
+  display: flex;
+}
+.Przycisk{
+  background-color: $primary-color;
+  color: $white;
+  font-family: $font-secondary;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 33.6px;
+    }
+
+    span {
+      color: $Text-color;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 15.4px;
+    }
+  }
+
+  .pokazowa{
+    background-color: $card-bg;
+    color: $primary-color;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 20px;
+  }
+}
+
+main{
+  padding: 80px 160px;
+
+  .connector{
+    gap: 80px;
+  }
+  .left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 520px;
+    height: 600px;
+    background-color: $card-bg;
+    padding: 48px;
+    border-radius: 28px;
+
+    p{
+      color: $Index-text-color;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    h1{
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 58px;
+      margin-bottom: 20px;
+    }
+    span{
+      display: block;
+      width: 380px;
+      color: $Text-color;
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+  .pod_reka{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: $white;
+    padding: 24px;
+    border-radius: 20px;
+
+    h3{
+      font-size: 20px;
+      font-weight: 700;
+    }
+    span{
+      width: 300px;
+      font-size: 12px;
+      line-height: 18px;
+    }
+    p{
+      background-color: $yellow;
+      color: $primary-color;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 8px 16px;
+      margin-top: 6px;
+      margin-bottom: 0;
+      border-radius: 15px;
+    }
+  }
+  .right{
+    display: flex;
+    flex-direction: column;
+    width: 520px;
+    height: 600px;
+    background-color: $white;
+    padding: 48px;
+    border: 1px solid $card-bg;
+    border-radius: 28px;
+
+    h1{
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 50px;
+    }
+    span{
+      color: $Text-color;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+    form{
+      display: flex;
+      flex-direction: column;
+    }
+    label{
+      color: $primary-color;
+      font-family: $font-secondary;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    input{
+      height: 56px;
+      color: $primary-color;
+      font-family: $font-secondary;
+      font-size: 13px;
+      padding: 0 16px;
+      margin-bottom: 20px;
+      border: 1px solid $card-bg;
+      border-radius: 14px;
+    }
+    .blad{
+      color: $Index-text-color;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .Przycisk{
+      height: 56px;
+      margin-top: 12px;
+      border-radius: 28px;
+    }
+  }
+  .pokazowe_konta{
+    background-color: $card-bg;
+    padding: 16px 20px;
+    margin-top: 32px;
+    border-radius: 16px;
+
+    h4{
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    span{
+      display: block;
+      font-size: 11px;
+      line-height: 17px;
+      margin-bottom: 0;
+    }
+  }
+}

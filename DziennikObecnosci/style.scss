@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+$bg-color: #FFF9EE;
+$card-bg: #E7EDDF;
+$primary-color: #254D40;
+$white: #ffffff;
+$font-main: 'Nunito', sans-serif;
+$font-secondary: 'Inter', sans-serif;
+$Text-color: #5C6B61;
+$Index-text-color: #A44930;
+$yellow: #F6CD59;
+$brzoskwinia: #FBE9CF;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-main;
+}
+p,span{
+  font-family: $font-secondary;
+}
+h1,h2,h3,h4{
+  color: $primary-color;
+  font-family: $font-main;
+}
+
+body {
+  background-color: $bg-color;
+
+  a {
+    text-decoration: none;
+  }
+}
+.connector{
+  display: flex;
+}
+.Przycisk{
+  background-color: $primary-color;
+  color: $bg-color;
+  font-family: $font-secondary;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  padding: 9px 16px;
+  border-radius: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 33.6px;
+    }
+
+    span {
+      color: $Text-color;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 15.4px;
+    }
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    span{
+      color: $primary-color;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    a{
+      color: $primary-color;
+      font-family: $font-secondary;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .Przycisk{
+      color: $white;
+    }
+    .pokazowa{
+      background-color: $card-bg;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 20px;
+    }
+  }
+}
+
+.panel{
+  display: flex;
+
+  aside{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 260px;
+    height: 860px;
+    padding: 32px 24px;
+
+    .menu{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      p{
+        color: $Text-color;
+        font-size: 10px;
+        font-weight: 600;
+      }
+      a{
+        display: flex;
+        justify-content: space-between;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 19.6px;
+        padding: 14px;
+        border-radius: 14px;
+
+        span{
+          font-size: 13px;
+          font-weight: 600;
+        }
+      }
+      .wybrany{
+        background-color: $primary-color;
+        color: $bg-color;
+        font-weight: 600;
+      }
+    }
+    .dziecko{
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      background-color: $card-bg;
+      padding: 16px;
+      border-radius: 16px;
+
+      h3{
+        font-size: 17px;
+        font-weight: 800;
+        line-height: 23.8px;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+        line-height: 16.8px;
+      }
+    }
+    .pomoc{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 4px;
+
+      h4{
+        font-size: 14px;
+        font-weight: 700;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+        line-height: 16.8px;
+      }
+    }
+  }
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 1180px;
+  padding: 32px 40px;
+
+  .connector{
+    gap: 24px;
+  }
+  .powitanie{
+    h1{
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 50.4px;
+      margin-bottom: 3px;
+    }
+    span{
+      color: $Text-color;
+      font-size: 15px;
+      line-height: 21px;
+    }
+  }
+  .liczby{
+    gap: 16px;
+
+    div{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 33%;
+      height: 90px;
+      background-color: $white;
+      padding: 24px;
+      border-radius: 22px;
+
+      h2{
+        font-size: 28px;
+        font-weight: 800;
+      }
+      span{
+        color: $Text-color;
+        font-size: 13px;
+      }
+    }
+    .zielona{
+      background-color: $card-bg;
+    }
+  }
+  .left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 646px;
+  }
+  .right{
+    display: flex;
+    flex-direction: column;
+    width: 430px;
+  }
+  .kalendarz{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: $white;
+    padding: 24px;
+    border-radius: 22px;
+
+    .naglowek{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+
+      h2{
+        font-size: 23px;
+        font-weight: 800;
+      }
+    }
+    .strzalki{
+      display: flex;
+      gap: 12px;
+
+      a{
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 12px;
+        font-weight: 600;
+      }
+    }
+    .connector{
+      gap: 8px;
+
+      div{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 78px;
+        height: 48px;
+        background-color: $bg-color;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 13px;
+        font-weight: 500;
+        border-radius: 12px;
+      }
+      .pusty{
+        background-color: $white;
+      }
+      .obecny{
+        background-color: $card-bg;
+      }
+      .dzisiaj{
+        background-color: $yellow;
+        font-weight: 700;
+      }
+      .nieobecny{
+        background-color: $brzoskwinia;
+      }
+      .weekend{
+        color: $Text-color;
+      }
+    }
+    .dni{
+      p{
+        width: 78px;
+        color: $Text-color;
+        font-size: 11px;
+        font-weight: 600;
+        text-align: center;
+      }
+    }
+    .legenda{
+      color: $Text-color;
+      font-size: 10px;
+      margin-top: 6px;
+    }
+  }
+  .dzis{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: $card-bg;
+    padding: 24px;
+    border-radius: 22px;
+
+    h2{
+      font-size: 19px;
+      font-weight: 800;
+    }
+    p{
+      color: $primary-color;
+      font-size: 13px;
+
+      span{
+        color: $primary-color;
+        margin-right: 6px;
+      }
+    }
+    span{
+      color: $Text-color;
+      font-size: 13px;
+    }
+  }
+  .formularz{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: $white;
+    padding: 24px;
+    border-radius: 22px;
+
+    h2{
+      font-size: 23px;
+      font-weight: 800;
+    }
+    span{
+      color: $Text-color;
+      font-size: 13px;
+    }
+    form{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .pole{
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      label{
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 11px;
+        font-weight: 600;
+      }
+      input{
+        width: 100%;
+        background-color: $bg-color;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 13px;
+        padding: 14px;
+        border: none;
+        border-radius: 12px;
+      }
+    }
+    .uwaga{
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background-color: $card-bg;
+      padding: 16px;
+      border-radius: 14px;
+
+      h3{
+        font-size: 15px;
+        font-weight: 800;
+      }
+      span{
+        font-size: 12px;
+        line-height: 17px;
+      }
+    }
+    .Przycisk{
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 22px;
+    }
+    .dopisek{
+      font-size: 10px;
+    }
+  }
+  .komunikat{
+    color: $primary-color;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .lista{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: $white;
+    padding: 24px;
+    border-radius: 22px;
+
+    h2{
+      font-size: 23px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .wiersz{
+      align-items: center;
+      gap: 12px;
+      background-color: $bg-color;
+      padding: 12px 16px;
+      border-radius: 14px;
+
+      div{
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        width: 100%;
+      }
+      h3{
+        font-size: 16px;
+        font-weight: 700;
+      }
+      span{
+        color: $Text-color;
+        font-size: 12px;
+      }
+      select{
+        width: 130px;
+      }
+      input{
+        width: 110px;
+      }
+      select,input{
+        background-color: $white;
+        color: $primary-color;
+        font-family: $font-secondary;
+        font-size: 13px;
+        padding: 10px;
+        border: 1px solid $card-bg;
+        border-radius: 10px;
+      }
+    }
+    .Przycisk{
+      padding: 14px;
+      margin-top: 8px;
+      border: none;
+      border-radius: 22px;
+      cursor: pointer;
+    }
+  }
+}

@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 
 $bg-color: #FFF9EE;
 $card-bg: #E7EDDF;
@@ -9,6 +8,10 @@ $font-main: 'Nunito', sans-serif;
 $font-secondary: 'Inter', sans-serif;
 $Text-color: #5C6B61;
 $Index-text-color: #A44930;
+$yellow: #F4C85A;
+$fiolet: #E8DFF1;
+$brzoskwinia: #F8E6CB;
+$linia: #D7DDCF;
 
 * {
   margin: 0;
@@ -41,7 +44,7 @@ header {
   padding: 25px;
   margin: 0 20px;
 
-  #logo {
+  .logo {
     display: flex;
     flex-direction: column;
 
@@ -73,6 +76,13 @@ header {
       &:last-of-type {
         margin-right: 50px;
       }
+    }
+    .dziennik{
+      background-color: $card-bg;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 22px;
+      border-radius: 26px;
     }
      
   }
@@ -125,7 +135,7 @@ main{
   }
   .right{
     p{
-        background-color: #F4C85A;
+        background-color: $yellow;
         color: $primary-color;
         padding: 20px;
         border-radius: 26px;
@@ -189,7 +199,7 @@ main{
       margin-left: -150px;
     }
     ol li::marker{
-      color: #F4C85A;
+      color: $yellow;
     }
     
 
@@ -203,9 +213,6 @@ main{
           padding: 20px;
           width: 320px;
           margin-left: 130px;
-      }
-      h1{
-        font-size: 46;
       }
       ol{
         list-style-type: decimal-leading-zero;
@@ -231,6 +238,9 @@ main{
       p:has(+ h1){
         background-color: transparent;
         color: $Index-text-color;
+      }
+      h1{
+        font-size: 46px;
       }
     h1 + p{
     color: $Text-color;
@@ -258,21 +268,18 @@ main{
     }
     h2{
       font-family: $font-main;
-      font-size: 56;
+      font-size: 56px;
       font-weight: 800;
       color: $primary-color;
       margin: 0 0 0 40px;
     }
     .connector{
       justify-content: center;
+      gap: 30px;
       margin: 30px 0 0 0;
-      div:nth-child(4){
-        margin-right: 0;
-      }
       div{
-        width: 350px;
+        width: 300px;
         margin: 0 0 30px 0;
-        margin-right: 40px;
         background-color: $bg-color;
         p{
           color: $Index-text-color;
@@ -285,12 +292,9 @@ main{
         }
         span{
           color: $Text-color;
-          font-size: 12;
+          font-size: 12px;
         }
-        
-      }
-      div:nth-child(1){
-        margin-left: 30px;
+
       }
       
 
@@ -298,91 +302,150 @@ main{
 
 
   }
-    .etykieta {
-    color: $Index-text-color;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin: 0 0 10px 40px;
-  }
-
-  .czwarty {
-    padding: 50px 0 30px;
-
-    h2 {
+  .czwarty{
+    padding: 38px 72px 34px 72px;
+    p:has(+ h2){
+      color: $Index-text-color;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 18px;
+      margin-bottom: 9px;
+    }
+    h2{
       font-size: 36px;
-      margin: 0 0 30px 40px;
+      font-weight: 800;
+      line-height: 43.2px;
+      margin-bottom: 21px;
     }
-
-    .karty {
-      display: flex;
-      gap: 20px;
-      padding: 0 40px;
+    .connector{
+      gap: 24px;
+      div{
+        display: flex;
+        flex-direction: column;
+        width: 416px;
+        height: 166px;
+        padding: 18px 24px;
+        border-radius: 20px;
+        p{
+          color: $primary-color;
+          font-size: 10px;
+          font-weight: 600;
+          line-height: 15px;
+          margin-bottom: 10px;
+        }
+        h3{
+          color: $primary-color;
+          font-size: 24px;
+          font-weight: 700;
+          line-height: 28.8px;
+          margin-bottom: 9px;
+        }
+        span{
+          color: $Text-color;
+          font-size: 14px;
+          line-height: 21px;
+          margin-bottom: 9px;
+        }
+        a{
+          color: $primary-color;
+          font-family: $font-secondary;
+          font-size: 13px;
+          font-weight: 600;
+          line-height: 19.5px;
+        }
+      }
+      .fiolet{
+        background-color: $fiolet;
+      }
+      .zielona{
+        background-color: $card-bg;
+      }
+      .brzoskwinia{
+        background-color: $brzoskwinia;
+      }
     }
-
-    .karta {
-      flex: 1;
-      padding: 20px;
-      border-radius: 26px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-
-      p { font-size: 10px; font-weight: 700; color: $Index-text-color; }
-      h3 { color: $primary-color; font-size: 18px; }
-      span { color: $Text-color; font-size: 12px; line-height: 18px; }
-      a { color: $primary-color; font-size: 12px; font-weight: 700; margin-top: auto; }
-    }
-
-    .karta--fiolet     { background-color: #E4DDF3; }
-    .karta--zielona    { background-color: $card-bg; }
-    .karta--brzoskwinia { background-color: #FBE9CF; }
   }
-
-  .piaty {
-    display: flex;
-    gap: 60px;
-    padding: 30px 40px 50px;
-
-    &__lewa {
-      flex: 1;
-
-      h2 { font-size: 32px; margin-bottom: 10px; }
-      span { color: $Text-color; font-size: 12px; }
+  .piaty{
+    gap: 64px;
+    padding: 48px 72px 35px 72px;
+    .left{
+      width: 480px;
+      p:has(+ h2){
+        color: $Index-text-color;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 18px;
+        margin-bottom: 15px;
+      }
+      h2{
+        font-size: 38px;
+        font-weight: 800;
+        line-height: 45.6px;
+        margin-bottom: 19px;
+      }
+      span{
+        color: $Text-color;
+        font-size: 15px;
+        line-height: 22.5px;
+      }
     }
-
-    &__prawa {
-      flex: 1.5;
-    }
-
-    .faq {
-      padding: 15px 0;
-      border-bottom: 1px solid rgba($primary-color, 0.2);
-
-      h3 { color: $primary-color; font-size: 14px; margin-bottom: 6px; }
-      span { color: $Text-color; font-size: 12px; line-height: 18px; }
+    .right{
+      width: 752px;
+      div{
+        padding-bottom: 23px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid $linia;
+        h3{
+          color: $primary-color;
+          font-size: 20px;
+          font-weight: 700;
+          line-height: 30px;
+          margin-bottom: 6px;
+        }
+        span{
+          color: $Text-color;
+          font-size: 14px;
+          line-height: 21px;
+        }
+      }
     }
   }
-
-  .cta {
-    display: flex;
+  .szosty{
     justify-content: space-between;
-    align-items: center;
-    background-color: #F4C85A;
-    border-radius: 26px;
-    margin: 0 40px 40px;
-    padding: 40px;
-
-    h2 { font-size: 28px; margin-bottom: 10px; }
-    span { color: $primary-color; font-size: 12px; line-height: 18px; }
-
-    .Przycisk {
-      width: auto;
-      justify-content: center;
-      padding: 10px 24px;
+    align-items: flex-start;
+    width: 1296px;
+    height: 226px;
+    background-color: $yellow;
+    border-radius: 28px;
+    margin: 20px 72px 35px 72px;
+    padding: 30px 36px;
+    .left{
+      width: 780px;
+    }
+    h2{
+      font-size: 38px;
+      font-weight: 800;
+      line-height: 45.6px;
+      margin-bottom: 17px;
+    }
+    span{
+      color: $primary-color;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .Przycisk{
+      width: 332px;
+      height: 56px;
+      margin-top: 53px;
+      padding: 0 22px;
+      border-radius: 28px;
+      color: $bg-color;
+      font-family: $font-secondary;
+      font-size: 14px;
+      font-weight: 600;
     }
   }
-  
+
 }
 
 
@@ -392,9 +455,12 @@ footer{
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-    background-color: #254D40;
-    color: white;
+    background-color: $primary-color;
+    color: $white;
     padding: 20px;
+    h2{
+      color: $white;
+    }
 }
 
 

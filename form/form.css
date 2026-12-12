@@ -75,6 +75,14 @@ nav a {
   white-space: nowrap;
 }
 
+nav .dziennik {
+  background-color: #e7eddf;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 15px 22px;
+  border-radius: 26px;
+}
+
 nav button {
   font-family: var(--inter);
   display: flex;

@@ -1,0 +1,357 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+
+p, span {
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2, h3, h4 {
+  color: #254D40;
+  font-family: "Nunito", sans-serif;
+}
+
+body {
+  background-color: #FFF9EE;
+}
+body a {
+  text-decoration: none;
+}
+
+.connector {
+  display: flex;
+}
+
+.Przycisk {
+  background-color: #254D40;
+  color: #FFF9EE;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  padding: 9px 16px;
+  border-radius: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+}
+header .logo {
+  display: flex;
+  flex-direction: column;
+}
+header .logo h2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 33.6px;
+}
+header .logo span {
+  color: #5C6B61;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 15.4px;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+header nav span {
+  color: #254D40;
+  font-size: 14px;
+  font-weight: 500;
+}
+header nav a {
+  color: #254D40;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+header nav .Przycisk {
+  color: #ffffff;
+}
+header nav .pokazowa {
+  background-color: #E7EDDF;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.panel {
+  display: flex;
+}
+.panel aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 260px;
+  height: 860px;
+  padding: 32px 24px;
+}
+.panel aside .menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.panel aside .menu p {
+  color: #5C6B61;
+  font-size: 10px;
+  font-weight: 600;
+}
+.panel aside .menu a {
+  display: flex;
+  justify-content: space-between;
+  color: #254D40;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19.6px;
+  padding: 14px;
+  border-radius: 14px;
+}
+.panel aside .menu a span {
+  font-size: 13px;
+  font-weight: 600;
+}
+.panel aside .menu .wybrany {
+  background-color: #254D40;
+  color: #FFF9EE;
+  font-weight: 600;
+}
+.panel aside .dziecko {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background-color: #E7EDDF;
+  padding: 16px;
+  border-radius: 16px;
+}
+.panel aside .dziecko h3 {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 23.8px;
+}
+.panel aside .dziecko span {
+  color: #5C6B61;
+  font-size: 12px;
+  line-height: 16.8px;
+}
+.panel aside .pomoc {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px;
+}
+.panel aside .pomoc h4 {
+  font-size: 14px;
+  font-weight: 700;
+}
+.panel aside .pomoc span {
+  color: #5C6B61;
+  font-size: 12px;
+  line-height: 16.8px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 1180px;
+  padding: 32px 40px;
+}
+main .connector {
+  gap: 24px;
+}
+main .powitanie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .powitanie h1 {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 50.4px;
+  margin-bottom: 3px;
+}
+main .powitanie span {
+  color: #5C6B61;
+  font-size: 15px;
+  line-height: 21px;
+}
+main .powitanie .Przycisk {
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 24px;
+}
+main .lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 348px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 22px;
+}
+main .lista .zakladki {
+  display: flex;
+  gap: 16px;
+  padding: 0 2px;
+  margin-bottom: 4px;
+}
+main .lista .zakladki a {
+  color: #5C6B61;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+main .lista .zakladki .wybrana {
+  color: #254D40;
+  font-weight: 600;
+}
+main .lista .wiadomosc {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #FFF9EE;
+  padding: 16px;
+  border-radius: 16px;
+}
+main .lista .wiadomosc .connector {
+  justify-content: space-between;
+  align-items: center;
+}
+main .lista .wiadomosc p {
+  color: #254D40;
+  font-size: 12px;
+  font-weight: 600;
+}
+main .lista .wiadomosc h3 {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 25px;
+  margin-top: 4px;
+}
+main .lista .wiadomosc span {
+  color: #5C6B61;
+  font-size: 12px;
+  line-height: 16.8px;
+}
+main .lista .wiadomosc .czas {
+  font-size: 10px;
+}
+main .lista .wiadomosc .nowa {
+  color: #254D40;
+  font-size: 10px;
+  font-weight: 600;
+}
+main .lista .otwarta {
+  background-color: #E7EDDF;
+}
+main .lista .info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 2px;
+}
+main .lista .info h4 {
+  font-size: 13px;
+  font-weight: 700;
+}
+main .lista .info span {
+  color: #5C6B61;
+  font-size: 11px;
+  line-height: 15.4px;
+}
+main .rozmowa {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 728px;
+  height: 619px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 22px;
+}
+main .rozmowa .temat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+main .rozmowa .temat h2 {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 36.4px;
+}
+main .rozmowa .temat span {
+  color: #5C6B61;
+  font-size: 13px;
+}
+main .rozmowa .dzien {
+  color: #5C6B61;
+  font-size: 10px;
+  font-weight: 600;
+}
+main .rozmowa .dymek {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #E7EDDF;
+  padding: 20px;
+  border-radius: 20px;
+}
+main .rozmowa .dymek p {
+  color: #5C6B61;
+  font-size: 11px;
+  font-weight: 600;
+}
+main .rozmowa .dymek span {
+  color: #254D40;
+  font-size: 15px;
+  line-height: 22px;
+}
+main .rozmowa .dymek .przeczytano {
+  font-size: 10px;
+  font-weight: 400;
+}
+main .rozmowa .moj {
+  background-color: #FFF9EE;
+}
+main .rozmowa .odpowiedz {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #FFF9EE;
+  padding: 18px 16px;
+  border-radius: 20px;
+}
+main .rozmowa .odpowiedz input {
+  background-color: #FFF9EE;
+  color: #254D40;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  border: none;
+  outline: none;
+}
+main .rozmowa .odpowiedz .connector {
+  justify-content: space-between;
+  align-items: center;
+}
+main .rozmowa .odpowiedz span {
+  color: #5C6B61;
+  font-size: 11px;
+}
+main .rozmowa .odpowiedz .Przycisk {
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
